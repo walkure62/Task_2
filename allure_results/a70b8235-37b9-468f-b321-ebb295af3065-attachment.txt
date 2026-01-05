@@ -1,0 +1,1 @@
+Пользователь с токеном Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjY5NWI5NTlmOTg0MjcwMDAxYmUyY2NkNyIsImlhdCI6MTc2NzYwOTc1OSwiZXhwIjoxNzY3NjEwOTU5fQ.X-WABrQW9QfSk9Kqwijf_GTS-54_cQ2rTqImAQ4OJyY удален
