@@ -12,26 +12,26 @@ class TestListOfUserOrders:
         
         response = OrderApi.get_user_orders(created_user["token"])
         json_response = response.json()
+        order = json_response["orders"][0]
         
         assert response.status_code == 200
         assert json_response["success"] == True
         assert "orders" in json_response
         assert isinstance(json_response["orders"], list)
+        assert len(json_response["orders"]) > 0
         assert "total" in json_response
         assert isinstance(json_response["total"], int)
         assert "totalToday" in json_response
         assert isinstance(json_response["totalToday"], int)
         
-        if len(json_response["orders"]) > 0:
-            order = json_response["orders"][0]
-            assert "_id" in order
-            assert "ingredients" in order
-            assert isinstance(order["ingredients"], list)
-            assert "status" in order
-            assert "number" in order
-            assert isinstance(order["number"], int)
-            assert "createdAt" in order
-            assert "updatedAt" in order
+        assert "_id" in order
+        assert "ingredients" in order
+        assert isinstance(order["ingredients"], list)
+        assert "status" in order
+        assert "number" in order
+        assert isinstance(order["number"], int)
+        assert "createdAt" in order
+        assert "updatedAt" in order
     
     @allure.description("Нельзя получить список заказов без авторизации")
     def test_cannot_get_user_orders_without_authorization(self):
