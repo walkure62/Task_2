@@ -1,0 +1,10 @@
+class Urls:
+    BASE_URL = 'https://stellarburgers.education-services.ru/'
+    CREATE_USER_URL = BASE_URL + '/api/auth/register'
+    LOGIN_USER_URL = BASE_URL+ '/api/auth/login'
+    CHANGE_USER_URL = BASE_URL+ '/api/auth/user'
+    DELETE_USER_URL = BASE_URL+ '/api/auth/user'
+    GET_INGREDIENTS_URL = BASE_URL + '/api/ingredients'
+    CREATE_ORDER_URL = BASE_URL + '/api/orders'
+    GET_LIST_OF_USER_ORDERS_URL = BASE_URL + '/api/orders'
+    GET_LIST_OF_ALL_ORDERS_URL = BASE_URL + '/api/orders'
